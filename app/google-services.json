@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369771446325",
+    "project_id": "seniorsetu-39a3e",
+    "storage_bucket": "seniorsetu-39a3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369771446325:android:a79d54bf111b3ae5e7717c",
+        "android_client_info": {
+          "package_name": "com.example.seniorsetu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBu4gGz2JSZ1Vc7LJJ2D-APv770nar58kI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

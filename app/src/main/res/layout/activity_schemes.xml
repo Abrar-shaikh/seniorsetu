@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Main Vertical Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#FFFFFF">
+
+        <!-- Toolbar -->
+        <androidx.appcompat.widget.Toolbar
+            android:layout_height="85dp"
+            android:paddingTop="30dp"
+            android:id="@+id/toolbar_schemes"
+            android:layout_width="match_parent"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:title="All Schemes"
+            app:titleTextColor="@android:color/white" />
+
+        <!-- RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewSchemes"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:clipToPadding="false"
+            android:scrollbars="vertical" />
+
+        <!-- Bottom Navigation -->
+        <include layout="@layout/bottom_nav_bar" />
+    </LinearLayout>
+
+    <!-- Load More Button OVERLAY -->
+    <Button
+        android:id="@+id/btnLoadMoreSchemes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|bottom"
+        android:layout_marginBottom="70dp"
+        android:text="LOAD MORE SCHEMES"
+        android:backgroundTint="#000000"
+        android:textColor="#FFFFFF"
+        android:visibility="gone"
+        android:elevation="6dp" />
+</FrameLayout>

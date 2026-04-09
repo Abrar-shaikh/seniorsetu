@@ -1,0 +1,110 @@
+<resources>
+    <color name="ocean_primary_dark">#0D47A1</color>
+    <color name="ocean_primary_light">#1976D2</color>
+    <color name="ocean_secondary_dark">#1565C0</color>
+    <color name="ocean_secondary_light">#42A5F5</color>
+    <color name="ocean_stroke">#E1F5FE</color>
+
+    <color name="ocean_accent">#00BCD4</color>
+
+    <color name="primary_color">#4A90E2</color> <!-- Matches primary_blue -->
+    <color name="background_color">#000000</color> <!-- Matches black -->
+
+
+
+    <!-- Success and Error States -->
+    <color name="success_green">#10B981</color>
+    <color name="success_green_light">#34D399</color>
+    <color name="error_red">#EF4444</color>
+    <color name="error_red_light">#F87171</color>
+
+    <!-- Loading and Progress -->
+    <color name="loading_overlay">#80000000</color>
+    <color name="progress_active">#4A90E2</color>
+    <color name="progress_inactive">#E5E7EB</color>
+
+    <!-- Form Validation -->
+    <color name="input_error">#DC2626</color>
+    <color name="input_success">#059669</color>
+    <color name="input_warning">#D97706</color>
+
+    <!-- Button States for Signup -->
+    <color name="signup_button_enabled">#4A90E2</color>
+    <color name="signup_button_disabled">#9CA3AF</color>
+    <color name="signup_button_pressed">#357ABD</color>
+
+    <!-- Toast and Snackbar -->
+    <color name="toast_background">#374151</color>
+    <color name="toast_text">#F9FAFB</color>
+
+    <!-- Spinner and Dropdown -->
+    <color name="spinner_background">#FFFFFF</color>
+    <color name="spinner_text">#374151</color>
+    <color name="spinner_hint">#9CA3AF</color>
+
+
+
+        <!-- Primary Colors -->
+        <color name="primary_black">#000000</color>
+    <color name="pure_white">#FFFFFF</color>
+
+        <!-- Gray Shades -->
+        <color name="dark_gray">#333333</color>
+        <color name="medium_gray">#666666</color>
+        <color name="border_gray">#808080</color>
+        <color name="light_gray">#CCCCCC</color>
+        <color name="gray">#808080</color>
+
+        <!-- Text Colors -->
+        <color name="text_black">#000000</color>
+        <color name="text_white">#FFFFFF</color>
+        <color name="text_gray">#666666</color>
+
+        <!-- Button States -->
+        <color name="button_pressed">#F5F5F5</color>
+
+        <!-- Legacy Colors (for backward compatibility) -->
+        <color name="white">#FFFFFF</color>
+        <color name="ocean_background">#E3F2FD</color>
+        <color name="ocean_text">#1565C0</color>
+
+
+        <!-- Primary Colors for Senior-friendly theme -->
+        <color name="primary_blue">#4A90E2</color>
+        <color name="primary_blue_dark">#357ABD</color>
+        <color name="accent_orange">#FF6B35</color>
+        <color name="accent_orange_light">#FF8A5C</color>
+
+        <!-- Background Colors -->
+        <color name="background_light">#F8FAFC</color>
+        <color name="background_gradient_start">#667eea</color>
+        <color name="background_gradient_end">#764ba2</color>
+
+        <!-- Text Colors -->
+        <color name="text_primary">#2D3748</color>
+        <color name="text_secondary">#718096</color>
+
+        <color name="text_white_80">#CCFFFFFF</color>
+
+        <!-- Card and Surface -->
+        <color name="card_background">#FFFFFF</color>
+        <color name="card_shadow">#1A000000</color>
+
+        <!-- Button Colors -->
+        <color name="button_primary">#4A90E2</color>
+        <color name="button_secondary">#E53E3E</color>
+        <color name="button_google">#DB4437</color>
+        <color name="button_phone">#34D399</color>
+        <color name="button_guest">#9F7AEA</color>
+
+        <!-- Default colors -->
+        <color name="purple_200">#FFBB86FC</color>
+        <color name="purple_500">#FF6200EE</color>
+        <color name="purple_700">#FF3700B3</color>
+        <color name="teal_200">#FF03DAC5</color>
+        <color name="teal_700">#FF018786</color>
+        <color name="black">#FF000000</color>
+
+
+
+    </resources>

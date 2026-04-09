@@ -1,0 +1,8 @@
+<!-- res/drawable/card_background_2.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="135"
+        android:startColor="#FF6B6B"
+        android:endColor="#556270" />
+    <corners android:radius="16dp" />
+</shape>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/dialogSchemeName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scheme Name"
+            android:textColor="@color/text_primary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/dialogSchemeCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Category"
+            android:textColor="@color/primary_blue"
+            android:textSize="14sp"
+            android:textStyle="italic" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="@color/light_gray" />
+
+        <!-- Use a helper layout for key-value pairs -->
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailLongDesc" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailEligibility" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailBenefits" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailAgeGroup" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailState" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailGovtLevel" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailCommunity" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailFees" />
+        <include layout="@layout/dialog_detail_item" android:id="@+id/detailContact" />
+
+        <Button
+            android:id="@+id/btnVisitPortal"
+            style="@style/CustomAppButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Visit Official Portal" />
+
+        <Button
+            android:id="@+id/btnCloseDialog"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Close"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+</ScrollView>

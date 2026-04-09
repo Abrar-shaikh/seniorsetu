@@ -1,0 +1,142 @@
+<resources>
+    <string name="app_name">seniorsetu</string>
+
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="image_description">Elderly woman flying on paper plane</string>
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="language_array">
+        <item>English</item>
+        <item>Hindi</item>
+    </string-array>
+
+    <!-- Additional strings for signup functionality -->
+    <!-- Keep all your existing strings and add these new ones -->
+
+    <!-- Step Titles -->
+    <string name="step_basic_info">Basic Information</string>
+    <string name="step_personal_info">Personal Information</string>
+    <string name="step_additional_info">Additional Information</string>
+
+    <!-- Button Labels -->
+    <string name="button_next">Next</string>
+    <string name="button_previous">Previous</string>
+    <string name="button_submit">Submit</string>
+    <string name="button_creating_account">Creating Account...</string>
+
+    <!-- Form Labels and Hints -->
+    <string name="hint_username">Username</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_age">Age</string>
+    <string name="hint_select_state">Select State</string>
+    <string name="hint_location_type">Location Type</string>
+    <string name="hint_gender">Gender</string>
+    <string name="hint_community">Community</string>
+    <string name="hint_disability">Do you have a disability?</string>
+    <string name="hint_minority">Are you from a minority community?</string>
+    <string name="hint_student">Are you a student?</string>
+
+    <!-- Validation Messages -->
+    <string name="error_empty_username">Username cannot be empty</string>
+    <string name="error_empty_email">Email cannot be empty</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_empty_password">Password cannot be empty</string>
+    <string name="error_weak_password">Password must be at least 6 characters</string>
+    <string name="error_empty_phone">Phone number cannot be empty</string>
+    <string name="error_invalid_phone">Please enter a valid phone number</string>
+    <string name="error_empty_age">Age cannot be empty</string>
+    <string name="error_invalid_age">Please enter a valid age</string>
+    <string name="error_empty_state">Please select a state</string>
+    <string name="error_empty_location">Please select location type</string>
+    <string name="error_empty_gender">Please select gender</string>
+    <string name="error_empty_community">Please select community</string>
+
+    <!-- Success Messages -->
+    <string name="success_account_created">Account created successfully!</string>
+    <string name="success_data_saved">Data saved successfully</string>
+
+    <!-- Error Messages -->
+    <string name="error_account_creation">Failed to create account</string>
+    <string name="error_network">Network error. Please check your connection</string>
+    <string name="error_email_exists">Email already exists</string>
+    <string name="error_saving_data">Failed to save user data</string>
+
+    <!-- Loading Messages -->
+    <string name="loading_creating_account">Creating your account...</string>
+    <string name="loading_saving_data">Saving your information...</string>
+
+    <!-- Dropdown Options -->
+    <string-array name="states_array">
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chhattisgarh</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>Odisha</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamil Nadu</item>
+        <item>Telangana</item>
+        <item>Tripura</item>
+        <item>Uttar Pradesh</item>
+        <item>Uttarakhand</item>
+        <item>West Bengal</item>
+    </string-array>
+
+    <string-array name="location_type_array">
+        <item>Urban</item>
+        <item>Rural</item>
+        <item>Semi-Urban</item>
+    </string-array>
+
+    <string-array name="community_array">
+        <item>General</item>
+        <item>OBC</item>
+        <item>SC</item>
+        <item>ST</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="yes_no_array">
+        <item>Yes</item>
+        <item>No</item>
+    </string-array>
+
+    <!-- Navigation -->
+    <string name="nav_back_to_login">Back to Login</string>
+    <string name="nav_to_main">Welcome to SeniorSetu</string>
+
+
+</resources>
+
+
